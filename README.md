@@ -110,9 +110,30 @@ Five **Image-Right / Typography-Left** (odd) and five **Image-Left / Typography-
 
 ---
 
+## Multi-Monitor & Aspect-Ratio Support
+
+All 14 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
+
+- **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
+- **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
+- **Seamless Borderless Edge Blending:** For mismatched monitors, generates and caches exact target-resolution canvases in `~/.cache/omarchy-bg-adapted/` by smoothly extending the source wallpaper's outer edges to fill the display with zero visible seams, borders, or divider lines.
+- **Broad Daemon Support & Hotplug Mode:** Automatically integrates with Omarchy 4.6+ (`omarchy-shell`), `swww`, `hyprpaper`, and `swaybg`, is wired into Omarchy theme/wallpaper hooks (`hooks/theme-set` and `hooks/bg-next`) by `./install.sh`, and supports live monitor hotplug events via:
+
+```bash
+# Adapt once for currently connected displays
+omarchy-adapt-wallpapers
+
+# Watch Hyprland IPC (.socket2.sock) for monitor hotplug events
+omarchy-adapt-wallpapers --watch
+```
+
+*(Requires `hyprctl`, `jq`, and ImageMagick `magick`; optional `socat` or `python3` for `--watch`.)*
+
+---
+
 ## Installation
 
-### Option 1: Full Installer Script (Recommended — includes Hyprland shadows/blur, GTK 3/4 hook & Strata palette)
+### Option 1: Full Installer Script (Recommended — includes Hyprland shadows/blur, multi-monitor adapter, GTK 3/4 hook & Strata palette)
 
 ```bash
 git clone https://github.com/techaeris/omarchy-theme-middle-earth.git

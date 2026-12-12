@@ -8,6 +8,8 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 THEME_SLUG="middle-earth"
 THEME_DEST="$HOME/.config/omarchy/themes/$THEME_SLUG"
 HOOK_DIR="$HOME/.config/omarchy/hooks/theme-set.d"
+BG_HOOK_DIR="$HOME/.config/omarchy/hooks/bg-next.d"
+LOCAL_BIN_DIR="$HOME/.local/bin"
 STRATA_THEMES_DIR="$HOME/.config/strata/themes"
 
 echo "==> Installing Middle Earth theme for Omarchy 4.6+..."
@@ -33,12 +35,36 @@ done
 cp "$SCRIPT_DIR/backgrounds/"*.jpg "$THEME_DEST/backgrounds/"
 echo "    Installed $(find "$THEME_DEST/backgrounds" -maxdepth 1 -type f | wc -l) wallpapers into $THEME_DEST/backgrounds/"
 
+# Install borderless multi-monitor / aspect-ratio wallpaper adapter
+if [[ -f "$SCRIPT_DIR/scripts/adapt-wallpapers.sh" ]]; then
+  mkdir -p "$THEME_DEST/scripts" "$LOCAL_BIN_DIR"
+  cp "$SCRIPT_DIR/scripts/adapt-wallpapers.sh" "$THEME_DEST/scripts/adapt-wallpapers.sh"
+  chmod +x "$THEME_DEST/scripts/adapt-wallpapers.sh"
+  ln -sfn "$THEME_DEST/scripts/adapt-wallpapers.sh" "$LOCAL_BIN_DIR/omarchy-adapt-wallpapers"
+  echo "    Installed multi-monitor adapter to $LOCAL_BIN_DIR/omarchy-adapt-wallpapers"
+fi
+
 # Install optional GTK 3 & GTK 4 theme-set sync hook
 if [[ -f "$SCRIPT_DIR/hooks/60-gtk-css-sync" ]]; then
   mkdir -p "$HOOK_DIR"
   cp "$SCRIPT_DIR/hooks/60-gtk-css-sync" "$HOOK_DIR/60-gtk-css-sync"
   chmod +x "$HOOK_DIR/60-gtk-css-sync"
   echo "    Installed GTK 3/4 sync hook to $HOOK_DIR/60-gtk-css-sync"
+fi
+
+# Install multi-monitor aspect-ratio hooks for theme & wallpaper changes
+if [[ -f "$SCRIPT_DIR/hooks/theme-set" ]]; then
+  mkdir -p "$HOOK_DIR"
+  cp "$SCRIPT_DIR/hooks/theme-set" "$HOOK_DIR/90-adapt-wallpapers"
+  chmod +x "$HOOK_DIR/90-adapt-wallpapers"
+  echo "    Installed theme-set wallpaper hook to $HOOK_DIR/90-adapt-wallpapers"
+fi
+
+if [[ -f "$SCRIPT_DIR/hooks/bg-next" ]]; then
+  mkdir -p "$BG_HOOK_DIR"
+  cp "$SCRIPT_DIR/hooks/bg-next" "$BG_HOOK_DIR/90-adapt-wallpapers"
+  chmod +x "$BG_HOOK_DIR/90-adapt-wallpapers"
+  echo "    Installed bg-next wallpaper hook to $BG_HOOK_DIR/90-adapt-wallpapers"
 fi
 
 # Install standalone Strata palette if Strata is installed or configured
@@ -59,3 +85,7 @@ echo ""
 echo "To cycle through all 14 wallpapers (4 panoramas + 10 asymmetric singles):"
 echo "  - Run:    omarchy theme bg next"
 echo "  - Or press: Super + Ctrl + Space (Background Switcher)"
+echo ""
+echo "Multi-monitor / aspect-ratio adaptation (16:9, 21:9, portrait, etc.):"
+echo "  - Run once:   omarchy-adapt-wallpapers"
+echo "  - Hotplug:    omarchy-adapt-wallpapers --watch"
