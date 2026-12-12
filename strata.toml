@@ -1,0 +1,21 @@
+# Middle Earth — Custom Strata File Manager Palette
+# Note: Strata already follows Omarchy Quattro live via ~/.config/strata/settings.toml (mode = "omarchy").
+# This standalone palette registers "Middle Earth" directly in Strata's Your Themes library as well.
+
+[[themes]]
+id = "middle-earth"
+name = "Middle Earth"
+background = "#151b1a"
+surface = "#242d29"
+text = "#d3e1db"
+accent = "#c8a261"
+danger = "#d45122"
+muted = "#1a221f"
+highlight = "#3b564e"
+border = "#c2cfca"
+dim_text = "#7d918a"
+syntax_keyword = "#c8a261"
+syntax_string = "#7fa074"
+syntax_constant = "#d67d3e"
+syntax_type = "#6fa39a"
+syntax_preprocessor = "#c2cfca"

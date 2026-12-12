@@ -1,0 +1,126 @@
+# Middle Earth — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Deep moss-forest stone backgrounds, Rivendell mist text, Golden Lorien accents,
+# Elven silver dividers, and Mordor ember alerts.
+
+[bar]
+background       = "#151b1a"
+background-alpha = 0.92
+text             = "#d3e1db"
+active           = "#c8a261"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(c8a261ee) rgba(c2cfcaee) rgba(3b564eee) 45deg"
+active-border-foreground = "rgba(c8a261ee) rgba(c2cfcaee) 45deg"
+
+[controls]
+normal-color        = "#d3e1db"
+normal-fill-alpha   = 0.05
+normal-border       = "#c2cfca"
+normal-border-width = 1
+normal-border-alpha = 0.28
+
+hover-cursor-color        = "#c8a261"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#c8a261"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+
+focus-color        = "#c8a261"
+focus-fill-alpha   = 0.12
+focus-border       = "#c8a261"
+focus-border-width = 1
+focus-border-alpha = 0.50
+
+selected-color        = "#3b564e"
+selected-fill-alpha   = 0.42
+selected-border       = "#c8a261"
+selected-border-width = 1
+selected-border-alpha = 0.75
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.40
+
+[popups]
+background       = "#1a221f"
+background-alpha = 0.96
+text             = "#d3e1db"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#1a221f"
+background-alpha = 0.97
+text             = "#d3e1db"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#1a221f"
+background-alpha = 0.96
+text             = "#d3e1db"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#c8a261"
+
+[launcher]
+background                = "#151b1a"
+background-alpha          = 0.95
+text                      = "#d3e1db"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0f1413"
+scrim-alpha               = 0.55
+selected-background       = "#3b564e"
+selected-background-alpha = 0.45
+selected-text             = "#c8a261"
+selected-border           = "#c8a261"
+selected-border-alpha     = 0.75
+
+[menu]
+background                = "#151b1a"
+background-alpha          = 0.96
+text                      = "#d3e1db"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0f1413"
+scrim-alpha               = 0.55
+selected-background       = "#3b564e"
+selected-background-alpha = 0.45
+selected-text             = "#c8a261"
+selected-border           = "#c8a261"
+selected-border-alpha     = 0.65
+
+[polkit]
+background       = "#1a221f"
+background-alpha = 0.98
+text             = "#d3e1db"
+text-error       = "#d45122"
+border           = "hyprland.active-border"
+border-error     = "#d45122"
+border-alpha     = 1.0
+scrim            = "#0f1413"
+scrim-alpha      = 0.60
+accent           = "#c8a261"
+
+[lock]
+background       = "#151b1a"
+background-alpha = 0.84
+text             = "#d3e1db"
+placeholder      = "#8d9d96"
+text-error       = "#d45122"
+border           = "rgba(c8a261ee) rgba(c2cfcaee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#d45122"
+border-alpha     = 1.0
+selection        = "#c8a261"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#d3e1db"
+selected-border         = "#c8a261"
+selected-border-alpha   = 1.0
+unselected-border       = "#c2cfca"
+unselected-border-alpha = 0.30

@@ -1,0 +1,43 @@
+# Middle Earth — Omarchy 4.6 Theme Palette
+# Extracted from Dogan Ural's 20 Middle-Earth panoramic paintings
+# Primary: Deep Forest & Ancient Slate | Accents: Golden Lorien, Elven Silver, Deep River Teal, Mordor Embers
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#c8a261"
+selection = "#3b564e"
+muted = "#616d67"
+
+# Backgrounds (Deep Forest & Ancient Slate / Dark Stone)
+background = "#151b1a"
+dark_background = "#1a221f"
+darker_background = "#0f1413"
+lighter_background = "#242d29"
+
+# Foregrounds (Rivendell Mist & Elven Silver)
+foreground = "#d3e1db"
+dark_foreground = "#7d918a"
+light_foreground = "#c2cfca"
+bright_foreground = "#e6f0ec"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Lorien Gold -> Elven Silver -> River Teal)
+hyprland_active_border = "rgba(c8a261ee) rgba(c2cfcaee) rgba(3b564eee) 45deg"
+hyprland_inactive_border = "rgba(242d29cc)"
+
+# Semantic & ANSI Colors
+red = "#d45122"
+yellow = "#c8a261"
+orange = "#d67d3e"
+green = "#7fa074"
+cyan = "#6fa39a"
+blue = "#6e929e"
+magenta = "#a9879e"
+brown = "#8c6d46"
+
+bright_red = "#e86a3a"
+bright_yellow = "#e0be7c"
+bright_green = "#99bd8c"
+bright_cyan = "#8ec0b6"
+bright_blue = "#8fb3bf"
+bright_magenta = "#c4a3b9"

@@ -1,0 +1,149 @@
+<div align="center">
+
+<img src="assets/icon.png" alt="Middle Earth Omarchy Theme Emblem" width="180" />
+
+# Middle Earth for Omarchy
+
+**A dark, atmospheric Lord of the Rings–inspired theme for Omarchy 4.6+, Arch Linux & Hyprland**
+
+[![Omarchy 4.6+](https://img.shields.io/badge/Omarchy-4.6%2B-c8a261?style=for-the-badge&labelColor=151b1a)](https://omarchy.org/)
+[![Arch Linux](https://img.shields.io/badge/Arch%20Linux-blue?style=for-the-badge&logo=archlinux&logoColor=c8a261&color=3b564e&labelColor=151b1a)](https://archlinux.org/)
+[![Hyprland](https://img.shields.io/badge/Hyprland-Wayland-6fa39a?style=for-the-badge&labelColor=151b1a)](https://hyprland.org/)
+[![Strata](https://img.shields.io/badge/Strata%20%26%20Flea-Quattro%20Sync-c8a261?style=for-the-badge&labelColor=151b1a)](#what-is-themed)
+[![License: MIT](https://img.shields.io/badge/Config%20License-MIT-7fa074?style=for-the-badge&labelColor=151b1a)](LICENSE)
+
+<br />
+
+<img src="assets/hero-showcase.png" alt="Middle Earth Omarchy Theme Showcase" width="100%" />
+
+</div>
+
+---
+
+## Overview
+
+**Middle Earth** brings the misty stone, ancient forests, and antique gold filigree of Tolkien's world to **Omarchy 4.6+**. Every color in [`colors.toml`](colors.toml) was curated directly from **Dogan Ural's** atmospheric Middle-earth paintings—anchoring the desktop in deep forest-slate (`#151b1a`), dark stone surfaces (`#242d29`), Rivendell mist text (`#d3e1db`), Golden Lorien highlights (`#c8a261`), Deep River Teal selections (`#3b564e`), and Mordor ember alerts (`#d45122`), all validated to WCAG AA/AAA readability standards via `omarchy agent look theme`.
+
+### What Is Themed
+
+- **Hyprland (`hyprland.lua` & `colors.toml`):** Antique Lorien gold → Elven silver → Deep River Teal `45deg` active border gradient, dark stone inactive borders, subtle stone/glass blur, and deep drop shadows.
+- **Omarchy 4.6 Shell (`shell.toml`):** Skins the top bar, app launcher, Omarchy menu, notifications, OSD, polkit dialogs, carousel background switcher, and lockscreen with dark forest-slate surfaces, Elven silver borders, and Lorien gold focus rings.
+- **Terminals (Auto-generated from `colors.toml`):** Full 16-color + selection/cursor palettes for **Ghostty**, **Alacritty**, **Foot**, and **Kitty**.
+- **GTK 3 & GTK 4 (`gtk.css` + optional sync hook):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
+- **File Managers (Strata & Flea):** Full live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
+- **System & Developer Ecosystem:** Automatically skins **Chromium/Helium** browser chrome, **Qt**, **btop**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting via Omarchy's native template engine.
+
+---
+
+<div align="center">
+  <img src="assets/banner-divider.png" alt="Middle Earth Blended Vista Divider" width="100%" />
+</div>
+
+---
+
+## Desktop Screenshots
+
+| Omarchy Menu & Asymmetric Wallpaper | App Launcher & Gold-Tinted Icons |
+| :---: | :---: |
+| ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
+
+| Background Switcher (All 14 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| :---: | :---: |
+| ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
+
+<div align="center">
+  <img src="assets/screenshots/screenshot-05.png" alt="Ghostty Fastfetch with Middle Earth Palette" width="88%" />
+  <br />
+  <em>Ghostty + fastfetch showcasing the active Middle Earth Omarchy 4.6 palette</em>
+</div>
+
+---
+
+## Color Palette
+
+| Role | Name | Hex | Swatch |
+| :--- | :--- | :---: | :---: |
+| **Background** | Deep Forest Slate | `#151b1a` | ![#151b1a](https://img.shields.io/badge/%20-151b1a?style=flat-square&color=151b1a) |
+| **Dark Surface** | Ancient Forest Shadow | `#1a221f` | ![#1a221f](https://img.shields.io/badge/%20-1a221f?style=flat-square&color=1a221f) |
+| **Surface / Cards** | Dark Stone | `#242d29` | ![#242d29](https://img.shields.io/badge/%20-242d29?style=flat-square&color=242d29) |
+| **Active / Selection** | Deep River Teal | `#3b564e` | ![#3b564e](https://img.shields.io/badge/%20-3b564e?style=flat-square&color=3b564e) |
+| **Muted / Comments** | Weathered Stone | `#616d67` | ![#616d67](https://img.shields.io/badge/%20-616d67?style=flat-square&color=616d67) |
+| **Border / Secondary Text** | Elven Silver | `#c2cfca` | ![#c2cfca](https://img.shields.io/badge/%20-c2cfca?style=flat-square&color=c2cfca) |
+| **Primary Foreground** | Rivendell Mist | `#d3e1db` | ![#d3e1db](https://img.shields.io/badge/%20-d3e1db?style=flat-square&color=d3e1db) |
+| **Accent / Highlights** | Golden Lorien / Argonath Gold | `#c8a261` | ![#c8a261](https://img.shields.io/badge/%20-c8a261?style=flat-square&color=c8a261) |
+| **Warning / Alert** | Mordor Embers | `#d45122` | ![#d45122](https://img.shields.io/badge/%20-d45122?style=flat-square&color=d45122) |
+| **Green** | Fangorn Moss | `#7fa074` | ![#7fa074](https://img.shields.io/badge/%20-7fa074?style=flat-square&color=7fa074) |
+| **Cyan** | Anduin River Mist | `#6fa39a` | ![#6fa39a](https://img.shields.io/badge/%20-6fa39a?style=flat-square&color=6fa39a) |
+| **Blue** | Caradhras Alpine Slate | `#6e929e` | ![#6e929e](https://img.shields.io/badge/%20-6e929e?style=flat-square&color=6e929e) |
+| **Magenta** | Doors of Durin Twilight | `#a9879e` | ![#a9879e](https://img.shields.io/badge/%20-a9879e?style=flat-square&color=a9879e) |
+| **Orange** | Hearth of Bree | `#d67d3e` | ![#d67d3e](https://img.shields.io/badge/%20-d67d3e?style=flat-square&color=d67d3e) |
+
+---
+
+## Wallpaper Collection (`14 × 2880×1800` 16:10 Wallpapers)
+
+Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
+
+### 4 Five-Panel Panoramic Montages (All 20 Scenes)
+Each panorama arranges five portrait paintings side-by-side separated by thin carved stone and antique gold filigree dividers placed strictly outside the panel bounds:
+
+1. `middle_earth_pan_1.jpg` — **Argonath · Bree · Caradhras · Doors of Durin · Edoras**
+2. `middle_earth_pan_2.jpg` — **Esgaroth · Fangorn · Grey Havens · Helm's Deep · Isengard**
+3. `middle_earth_pan_3.jpg` — **Khazad-Dûm · Lothlórien · Minas Morgul · Minas Tirith · Mordor**
+4. `middle_earth_pan_4.jpg` — **Moria · Mount Doom · Pelennor Fields · Rivendell · The Shire**
+
+### 10 Alternating Asymmetric Single-Scene Wallpapers
+Five **Image-Right / Typography-Left** (odd) and five **Image-Left / Typography-Right** (even) compositions featuring full-height uncropped portraits in antique gold Elven corner frames over textured ancient slate stone with chiseled gold serif lettering and Elven knotwork:
+
+| File | Scene | Layout |
+| :--- | :--- | :--- |
+| `middle_earth_single_01.jpg` | **Doors of Durin** | Image Right · Typography Left |
+| `middle_earth_single_02.jpg` | **Argonath** | Image Left · Typography Right |
+| `middle_earth_single_03.jpg` | **Fangorn** | Image Right · Typography Left |
+| `middle_earth_single_04.jpg` | **Helm's Deep** | Image Left · Typography Right |
+| `middle_earth_single_05.jpg` | **Khazad-Dûm** | Image Right · Typography Left |
+| `middle_earth_single_06.jpg` | **Minas Morgul** | Image Left · Typography Right |
+| `middle_earth_single_07.jpg` | **Minas Tirith** | Image Right · Typography Left |
+| `middle_earth_single_08.jpg` | **Mordor** | Image Left · Typography Right |
+| `middle_earth_single_09.jpg` | **Rivendell** | Image Right · Typography Left |
+| `middle_earth_single_10.jpg` | **The Shire** | Image Left · Typography Right |
+
+---
+
+## Installation
+
+### Option 1: Full Installer Script (Recommended — includes Hyprland shadows/blur, GTK 3/4 hook & Strata palette)
+
+```bash
+git clone https://github.com/techaeris/omarchy-theme-middle-earth.git
+cd omarchy-theme-middle-earth
+./install.sh
+omarchy theme set "Middle Earth"
+```
+
+### Option 2: Native Omarchy 4.6 One-Line Theme Install
+
+```bash
+omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
+```
+
+*(Note: For security, `omarchy theme install` omits `.lua` files from cloned repositories and regenerates `hyprland.lua` automatically from `colors.toml`. Use Option 1 if you also want the custom stone blur/shadow `hyprland.lua`, the GTK 3/4 sync hook, and the standalone Strata palette installed automatically.)*
+
+### Cycling Wallpapers
+
+- Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 14 wallpapers.
+
+---
+
+## Artwork Attribution & Credits
+
+All of the extraordinary Middle-earth paintings featured in this theme's wallpapers and serving as the visual inspiration for this color palette were created by **Dogan Ural**. Every panoramic montage and single-scene wallpaper in this repository was carefully framed to preserve 100% of Dogan Ural's original artwork, scene titles, and artist credits uncropped and unobstructed.
+
+Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+
+---
+
+## License
+
+The theme configuration files, color definitions, hooks, and install scripts are released under the [MIT License](LICENSE). All rights to the original Middle-earth artwork belong exclusively to **Dogan Ural**.
