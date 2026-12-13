@@ -59,9 +59,9 @@
 
 ### Wallpaper Flavors
 
-| Gandalf — Fellowship Edition | Aragorn II — Fellowship Edition |
+| Gandalf — Fellowship Edition | Aragorn — Fellowship Edition |
 | :---: | :---: |
-| ![Gandalf — Fellowship Edition](backgrounds/gandalf.jpg) | ![Aragorn II — Fellowship Edition](backgrounds/aragorn.jpg) |
+| ![Gandalf — Fellowship Edition](backgrounds/gandalf.jpg) | ![Aragorn — Fellowship Edition](backgrounds/aragorn.jpg) |
 
 | The Balrog — Shadow & Flame | Rivendell — Scenic Landscape Panel |
 | :---: | :---: |
@@ -135,7 +135,7 @@ Framed in antique gold Elven corner borders over deep forest-slate stone with ch
 
 | File | Character | Layout |
 | :--- | :--- | :--- |
-| `aragorn.jpg` | **Aragorn II** | Portrait Left · Typography Right |
+| `aragorn.jpg` | **Aragorn** | Portrait Left · Typography Right |
 | `balrog.jpg` | **The Balrog** | Portrait Left · Typography Right |
 | `boromir.jpg` | **Boromir** | Portrait Left · Typography Right |
 | `frodo-baggins.jpg` | **Frodo Baggins** | Portrait Left · Typography Right |
