@@ -57,6 +57,16 @@
   <em>Ghostty + fastfetch showcasing the active Middle Earth Omarchy 4.6 palette</em>
 </div>
 
+### Wallpaper Flavors
+
+| Gandalf — Fellowship Edition | Aragorn II — Fellowship Edition |
+| :---: | :---: |
+| ![Gandalf — Fellowship Edition](backgrounds/gandalf.jpg) | ![Aragorn II — Fellowship Edition](backgrounds/aragorn.jpg) |
+
+| The Balrog — Shadow & Flame | Rivendell — Scenic Landscape Panel |
+| :---: | :---: |
+| ![The Balrog — Shadow & Flame](backgrounds/balrog.jpg) | ![Rivendell — Scenic Landscape Panel](backgrounds/middle_earth_single_09.jpg) |
+
 ---
 
 ## Color Palette
