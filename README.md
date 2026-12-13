@@ -22,7 +22,7 @@
 
 ## Overview
 
-**Middle Earth** brings the misty stone, ancient forests, and antique gold filigree of Tolkien's world to **Omarchy 4.6+**. Every color in [`colors.toml`](colors.toml) was curated directly from **Dogan Ural's** atmospheric Middle-earth paintings—anchoring the desktop in deep forest-slate (`#151b1a`), dark stone surfaces (`#242d29`), Rivendell mist text (`#d3e1db`), Golden Lorien highlights (`#c8a261`), Deep River Teal selections (`#3b564e`), and Mordor ember alerts (`#d45122`), all validated to WCAG AA/AAA readability standards via `omarchy agent look theme`.
+**Middle Earth** brings the misty stone, ancient forests, and antique gold filigree of Tolkien's world to **Omarchy 4.6+**. Every color in [`colors.toml`](colors.toml) was curated directly from **Dogan Ural's** atmospheric Middle-earth landscape paintings—anchoring the desktop in deep forest-slate (`#151b1a`), dark stone surfaces (`#242d29`), Rivendell mist text (`#d3e1db`), Golden Lorien highlights (`#c8a261`), Deep River Teal selections (`#3b564e`), and Mordor ember alerts (`#d45122`), all validated to WCAG AA/AAA readability standards via `omarchy agent look theme`.
 
 ### What Is Themed
 
@@ -100,7 +100,7 @@
 
 ## Wallpaper Collection (`38 × 2880×1800` 16:10 Wallpapers)
 
-Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
+Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original landscape artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
 ### 4 Five-Panel Panoramic Montages (All 20 Scenes)
 Each panorama arranges five portrait paintings side-by-side separated by thin carved stone and antique gold filigree dividers placed strictly outside the panel bounds:
@@ -138,8 +138,8 @@ Ten **Image-Right / Typography-Left** (odd) and nine **Image-Left / Typography-R
 ### 1 Middle Earth Omarchy Theme Emblem Wallpaper
 - `middle-earth-omarchy-theme-built-by-techaeris.jpg` — **Middle Earth · Omarchy Community Theme Emblem** (centered Doors-of-Durin Arch & White Tree crest framed in antique Lorien gold on deep forest-slate stone)
 
-### 14 Middle-earth Character Portrait Wallpapers (`2880×1800` · `400 PPI`)
-Framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
+### 14 Custom Middle-earth Character Portrait Wallpapers (`2880×1800` · `400 PPI`)
+Custom character designs created for this theme—featuring the Fellowship of the Ring, rulers, and creatures/foes—framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
 
 | File | Character | Layout |
 | :--- | :--- | :--- |
@@ -162,7 +162,7 @@ Framed in antique gold Elven corner borders over deep forest-slate stone with ch
 
 ## Multi-Monitor & Aspect-Ratio Support
 
-All 38 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
+All 38 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of the artwork, scene titles, and Dogan Ural's original landscape artist attribution without cropping or stretching:
 
 - **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
 - **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
@@ -209,12 +209,11 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 
 ## Artwork Attribution & Credits
 
-All of the extraordinary Middle-earth paintings featured in this theme's wallpapers and serving as the visual inspiration for this color palette were created by **Dogan Ural**. Every panoramic montage and single-scene wallpaper in this repository was carefully framed to preserve 100% of Dogan Ural's original artwork, scene titles, and artist credits uncropped and unobstructed.
-
-Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+- **Scenic Middle-earth Landscape Artwork (4 Panoramas & 19 Single-Scene Wallpapers):** The scenic Middle-earth landscape paintings featured in the original wallpaper set (`middle_earth_pan_1–4.jpg` and `middle_earth_single_01–19.jpg`) and serving as the visual inspiration for this color palette were created by **Dogan Ural**. Every panoramic montage and single-scene landscape wallpaper in this repository was carefully framed to preserve 100% of Dogan Ural's original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+- **Custom Character & Emblem Wallpapers (14 Character Portraits & 1 Theme Emblem):** The Fellowship of the Ring, rulers, and creatures/foes character wallpapers (`aragorn.jpg` through `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpaper (`middle-earth-omarchy-theme-built-by-techaeris.jpg`), are custom designs created specifically for this theme.
 
 ---
 
 ## License
 
-The theme configuration files, color definitions, hooks, and install scripts are released under the [MIT License](LICENSE). All rights to the original Middle-earth artwork belong exclusively to **Dogan Ural**.
+The theme configuration files, color definitions, hooks, and install scripts are released under the [MIT License](LICENSE). All rights to the scenic Middle-earth landscape paintings featured in the original wallpaper set belong exclusively to **Dogan Ural**.
