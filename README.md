@@ -55,7 +55,7 @@
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
 
-| Background Switcher (All 38 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| Background Switcher (All 39 Wallpapers) | Strata File Manager & Ghostty Terminal |
 | :---: | :---: |
 | ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
 
@@ -98,7 +98,7 @@
 
 ---
 
-## Wallpaper Collection (`38 × 2880×1800` 16:10 Wallpapers)
+## Wallpaper Collection (`39 × 2880×1800` 16:10 Wallpapers)
 
 Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original landscape artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
@@ -135,8 +135,9 @@ Ten **Image-Right / Typography-Left** (odd) and nine **Image-Left / Typography-R
 | `middle_earth_single_18.jpg` | **Mount Doom** | Image Left · Typography Right |
 | `middle_earth_single_19.jpg` | **Pelennor Fields** | Image Right · Typography Left |
 
-### 1 Middle Earth Omarchy Theme Emblem Wallpaper
+### 2 Custom Middle Earth Omarchy Theme Emblem Wallpapers
 - `middle-earth-omarchy-theme-built-by-techaeris.jpg` — **Middle Earth · Omarchy Community Theme Emblem** (centered Doors-of-Durin Arch & White Tree crest framed in antique Lorien gold on deep forest-slate stone)
+- `techaeris.png` — **Techaeris · Middle Earth Omarchy Community Theme Emblem** (centered emerald phoenix crest inside the Doors-of-Durin Arch & golden White Tree on deep forest-slate stone, `2880×1800` · `400 PPI`)
 
 ### 14 Custom Middle-earth Character Portrait Wallpapers (`2880×1800` · `400 PPI`)
 Custom character designs created for this theme—featuring the Fellowship of the Ring, rulers, and creatures/foes—framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
@@ -162,7 +163,7 @@ Custom character designs created for this theme—featuring the Fellowship of th
 
 ## Multi-Monitor & Aspect-Ratio Support
 
-All 38 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of the artwork, scene titles, and Dogan Ural's original landscape artist attribution without cropping or stretching:
+All 39 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of the artwork, scene titles, and Dogan Ural's original landscape artist attribution without cropping or stretching:
 
 - **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
 - **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
@@ -203,14 +204,14 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 ### Cycling Wallpapers
 
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
-- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 38 wallpapers.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 39 wallpapers.
 
 ---
 
 ## Artwork Attribution & Credits
 
 - **Scenic Middle-earth Landscape Artwork (4 Panoramas & 19 Single-Scene Wallpapers):** The scenic Middle-earth landscape paintings featured in the original wallpaper set (`middle_earth_pan_1–4.jpg` and `middle_earth_single_01–19.jpg`) and serving as the visual inspiration for this color palette were created by **Dogan Ural**. Every panoramic montage and single-scene landscape wallpaper in this repository was carefully framed to preserve 100% of Dogan Ural's original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
-- **Custom Character & Emblem Wallpapers (14 Character Portraits & 1 Theme Emblem):** The Fellowship of the Ring, rulers, and creatures/foes character wallpapers (`aragorn.jpg` through `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpaper (`middle-earth-omarchy-theme-built-by-techaeris.jpg`), are custom designs created specifically for this theme.
+- **Custom Character & Emblem Wallpapers (14 Character Portraits & 2 Theme Emblems):** The Fellowship of the Ring, rulers, and creatures/foes character wallpapers (`aragorn.jpg` through `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpapers (`middle-earth-omarchy-theme-built-by-techaeris.jpg` and `techaeris.png`), are custom designs created specifically for this theme.
 
 ---
 

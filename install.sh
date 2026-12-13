@@ -31,8 +31,10 @@ for f in colors.toml hyprland.lua shell.toml gtk.css strata.toml; do
   fi
 done
 
-# Copy all 38 wallpapers (4 panoramas + 19 alternating singles + 1 emblem + 14 character portraits)
-cp "$SCRIPT_DIR/backgrounds/"*.jpg "$THEME_DEST/backgrounds/"
+# Copy all 39 wallpapers (4 panoramas + 19 alternating singles + 2 emblems + 14 character portraits)
+for img in "$SCRIPT_DIR/backgrounds/"*; do
+  [[ -f "$img" ]] && cp "$img" "$THEME_DEST/backgrounds/"
+done
 echo "    Installed $(find "$THEME_DEST/backgrounds" -maxdepth 1 -type f | wc -l) wallpapers into $THEME_DEST/backgrounds/"
 
 # Install borderless multi-monitor / aspect-ratio wallpaper adapter
@@ -82,7 +84,7 @@ echo "To activate the theme:"
 echo "  1. Run:   omarchy theme set \"Middle Earth\""
 echo "  2. Or open the Theme Picker with: Super + Ctrl + Shift + Space"
 echo ""
-echo "To cycle through all 38 wallpapers (4 panoramas + 19 singles + 1 emblem + 14 character portraits):"
+echo "To cycle through all 39 wallpapers (4 panoramas + 19 singles + 2 emblems + 14 character portraits):"
 echo "  - Run:    omarchy theme bg next"
 echo "  - Or press: Super + Ctrl + Space (Background Switcher)"
 echo ""
