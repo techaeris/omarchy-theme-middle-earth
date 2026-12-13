@@ -47,7 +47,7 @@
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
 
-| Background Switcher (All 14 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| Background Switcher (All 23 Wallpapers) | Strata File Manager & Ghostty Terminal |
 | :---: | :---: |
 | ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
 
@@ -80,7 +80,7 @@
 
 ---
 
-## Wallpaper Collection (`14 × 2880×1800` 16:10 Wallpapers)
+## Wallpaper Collection (`23 × 2880×1800` 16:10 Wallpapers)
 
 Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
@@ -92,8 +92,8 @@ Each panorama arranges five portrait paintings side-by-side separated by thin ca
 3. `middle_earth_pan_3.jpg` — **Khazad-Dûm · Lothlórien · Minas Morgul · Minas Tirith · Mordor**
 4. `middle_earth_pan_4.jpg` — **Moria · Mount Doom · Pelennor Fields · Rivendell · The Shire**
 
-### 10 Alternating Asymmetric Single-Scene Wallpapers
-Five **Image-Right / Typography-Left** (odd) and five **Image-Left / Typography-Right** (even) compositions featuring full-height uncropped portraits in antique gold Elven corner frames over textured ancient slate stone with chiseled gold serif lettering and Elven knotwork:
+### 19 Alternating Asymmetric Single-Scene Wallpapers
+Ten **Image-Right / Typography-Left** (odd) and nine **Image-Left / Typography-Right** (even) compositions featuring full-height uncropped portraits in antique gold Elven corner frames over textured ancient slate stone with chiseled gold serif lettering and Elven knotwork:
 
 | File | Scene | Layout |
 | :--- | :--- | :--- |
@@ -107,12 +107,21 @@ Five **Image-Right / Typography-Left** (odd) and five **Image-Left / Typography-
 | `middle_earth_single_08.jpg` | **Mordor** | Image Left · Typography Right |
 | `middle_earth_single_09.jpg` | **Rivendell** | Image Right · Typography Left |
 | `middle_earth_single_10.jpg` | **The Shire** | Image Left · Typography Right |
+| `middle_earth_single_11.jpg` | **Bree** | Image Right · Typography Left |
+| `middle_earth_single_12.jpg` | **Caradhras** | Image Left · Typography Right |
+| `middle_earth_single_13.jpg` | **Esgaroth** | Image Right · Typography Left |
+| `middle_earth_single_14.jpg` | **Grey Havens** | Image Left · Typography Right |
+| `middle_earth_single_15.jpg` | **Isengard** | Image Right · Typography Left |
+| `middle_earth_single_16.jpg` | **Lothlórien** | Image Left · Typography Right |
+| `middle_earth_single_17.jpg` | **Moria** | Image Right · Typography Left |
+| `middle_earth_single_18.jpg` | **Mount Doom** | Image Left · Typography Right |
+| `middle_earth_single_19.jpg` | **Pelennor Fields** | Image Right · Typography Left |
 
 ---
 
 ## Multi-Monitor & Aspect-Ratio Support
 
-All 14 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
+All 23 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
 
 - **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
 - **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
@@ -153,7 +162,7 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 ### Cycling Wallpapers
 
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
-- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 14 wallpapers.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 23 wallpapers.
 
 ---
 

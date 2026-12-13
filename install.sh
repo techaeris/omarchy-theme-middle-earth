@@ -31,7 +31,7 @@ for f in colors.toml hyprland.lua shell.toml gtk.css strata.toml; do
   fi
 done
 
-# Copy all 14 wallpapers (4 five-panel panoramas + 10 alternating 16:10 singles)
+# Copy all 23 wallpapers (4 five-panel panoramas + 19 alternating 16:10 singles)
 cp "$SCRIPT_DIR/backgrounds/"*.jpg "$THEME_DEST/backgrounds/"
 echo "    Installed $(find "$THEME_DEST/backgrounds" -maxdepth 1 -type f | wc -l) wallpapers into $THEME_DEST/backgrounds/"
 
@@ -82,7 +82,7 @@ echo "To activate the theme:"
 echo "  1. Run:   omarchy theme set \"Middle Earth\""
 echo "  2. Or open the Theme Picker with: Super + Ctrl + Shift + Space"
 echo ""
-echo "To cycle through all 14 wallpapers (4 panoramas + 10 asymmetric singles):"
+echo "To cycle through all 23 wallpapers (4 panoramas + 19 asymmetric singles):"
 echo "  - Run:    omarchy theme bg next"
 echo "  - Or press: Super + Ctrl + Space (Background Switcher)"
 echo ""
