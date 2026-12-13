@@ -47,7 +47,7 @@
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
 
-| Background Switcher (All 24 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| Background Switcher (All 38 Wallpapers) | Strata File Manager & Ghostty Terminal |
 | :---: | :---: |
 | ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
 
@@ -80,7 +80,7 @@
 
 ---
 
-## Wallpaper Collection (`24 × 2880×1800` 16:10 Wallpapers)
+## Wallpaper Collection (`38 × 2880×1800` 16:10 Wallpapers)
 
 Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
@@ -120,11 +120,31 @@ Ten **Image-Right / Typography-Left** (odd) and nine **Image-Left / Typography-R
 ### 1 Middle Earth Omarchy Theme Emblem Wallpaper
 - `middle-earth-omarchy-theme-built-by-techaeris.jpg` — **Middle Earth · Omarchy Community Theme Emblem** (centered Doors-of-Durin Arch & White Tree crest framed in antique Lorien gold on deep forest-slate stone)
 
+### 14 Middle-earth Character Portrait Wallpapers (`2880×1800` · `400 PPI`)
+Framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
+
+| File | Character | Layout |
+| :--- | :--- | :--- |
+| `aragorn.jpg` | **Aragorn II** | Portrait Left · Typography Right |
+| `balrog.jpg` | **The Balrog** | Portrait Left · Typography Right |
+| `boromir.jpg` | **Boromir** | Portrait Left · Typography Right |
+| `frodo-baggins.jpg` | **Frodo Baggins** | Portrait Left · Typography Right |
+| `galadriel.jpg` | **Galadriel** | Portrait Left · Typography Right |
+| `gandalf.jpg` | **Gandalf** | Portrait Right · Typography Left |
+| `gimli.jpg` | **Gimli** | Portrait Right · Typography Left |
+| `gollum.jpg` | **Gollum** | Portrait Right · Typography Left |
+| `legolas.jpg` | **Legolas** | Portrait Right · Typography Left |
+| `meriadoc-brandybuck.jpg` | **Meriadoc Brandybuck** | Portrait Left · Typography Right |
+| `peregrin-took.jpg` | **Peregrin Took** | Portrait Right · Typography Left |
+| `samwise-gamgee.jpg` | **Samwise Gamgee** | Portrait Right · Typography Left |
+| `sauron.jpg` | **Sauron** | Portrait Right · Typography Left |
+| `witch-king.jpg` | **The Witch-king** | Portrait Left · Typography Right |
+
 ---
 
 ## Multi-Monitor & Aspect-Ratio Support
 
-All 24 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
+All 38 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of Dogan Ural's artwork, scene titles, and artist attribution without cropping or stretching:
 
 - **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
 - **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
@@ -165,7 +185,7 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 ### Cycling Wallpapers
 
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
-- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 24 wallpapers.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 38 wallpapers.
 
 ---
 
