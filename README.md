@@ -43,6 +43,14 @@
 
 ## Desktop Screenshots
 
+<div align="center">
+  <img src="assets/desktop-showcase.png" alt="Floating Terminal Showcase (Neovim, Fastfetch & Btop)" width="100%" />
+  <br />
+  <em>Floating Terminal Showcase (Neovim, Fastfetch &amp; Btop)</em>
+</div>
+
+<br />
+
 | Omarchy Menu & Asymmetric Wallpaper | App Launcher & Gold-Tinted Icons |
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
