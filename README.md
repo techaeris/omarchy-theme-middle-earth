@@ -32,6 +32,7 @@
 - **GTK 3 & GTK 4 (`gtk.css` + optional sync hook):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
 - **File Managers (Strata & Flea):** Full live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
 - **Optional Lockscreen Explorer Design ([`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml)):** Custom QML lockscreen design featuring a gilded Lorien Gold pill password box, classical serif 12-hour clock & date, location-based imperial weather, and dynamic `$USER` label.
+- **Optional Extras ([`cursors/Middle-Earth-Gold/`](cursors/Middle-Earth-Gold/) & [`fastfetch/`](fastfetch/)):** Dual XCursor + vector Hyprcursor **Middle-Earth-Gold** cursor theme and a custom **White Tree of Gondor** Fastfetch ASCII layout.
 - **System & Developer Ecosystem:** Automatically skins **Chromium/Helium** browser chrome, **Qt**, **btop**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting via Omarchy's native template engine.
 
 ---
@@ -259,6 +260,51 @@ omarchy-shell lock previewDesign my-middleearth
 ```
 
 *(You can also select **Middle Earth** under **Custom** in Lockscreen Explorer's UI. Toggle 12h/24h time via **Settings → Clock** or `omarchy-shell lock setClockFormat 12|24`, and switch `°F`/`°C` via the `omarchy.weather` `"unit"` setting in `~/.config/omarchy/shell.json`.)*
+
+---
+
+## Extras
+
+### Middle-Earth-Gold Cursor Theme (XCursor + Hyprcursor)
+
+A custom Elven-inspired cursor set in [`cursors/Middle-Earth-Gold/`](cursors/Middle-Earth-Gold/) forged in deep forest-slate (`#151b1a`), antique Lorien Gold (`#c8a261`), Bright Gold highlights (`#e8c37e`), and Mordor Ember (`#d45122`) forbidden indicators. Ships with both **multi-size XCursor binaries** (`24`, `32`, `48` px + `index.theme`) for GTK/Qt/XWayland apps and **native SVG Hyprcursors** (`hyprcursors/*.hlc` + `manifest.hl`) for crisp HiDPI scaling on Hyprland, including an 8-frame rotating One-Ring wait/progress spinner.
+
+<div align="center">
+  <img src="assets/cursor-preview.webp" alt="Middle-Earth-Gold XCursor and Hyprcursor Theme Preview" width="100%" />
+</div>
+
+```bash
+# 1. Install into your user icon/cursor directory
+mkdir -p ~/.local/share/icons
+cp -r cursors/Middle-Earth-Gold ~/.local/share/icons/
+
+# 2. Apply immediately in Hyprland
+hyprctl setcursor Middle-Earth-Gold 24
+
+# 3. Persist across sessions:
+#    In Omarchy 4.6+ (~/.config/hypr/envs.lua):
+#      hl.env("XCURSOR_THEME", "Middle-Earth-Gold")
+#      hl.env("HYPRCURSOR_THEME", "Middle-Earth-Gold")
+#    Or in classic hyprland.conf:
+#      env = XCURSOR_THEME,Middle-Earth-Gold
+#      env = HYPRCURSOR_THEME,Middle-Earth-Gold
+```
+
+### Middle Earth Fastfetch Layout (White Tree of Gondor)
+
+A custom Gold-and-Slate Fastfetch layout in [`fastfetch/`](fastfetch/) pairing a stylized **White Tree of Gondor & Seven Stars** inside a carved Moria arch ([`fastfetch/tree-of-gondor.txt`](fastfetch/tree-of-gondor.txt)) with a matching Middle Earth system summary ([`fastfetch/config.jsonc`](fastfetch/config.jsonc)) labeled **`Middle Earth for Omarchy • techaeris`**.
+
+```bash
+# Install the Middle Earth Fastfetch config & ASCII art
+mkdir -p ~/.config/fastfetch
+cp fastfetch/config.jsonc fastfetch/tree-of-gondor.txt ~/.config/fastfetch/
+
+# Run Fastfetch
+fastfetch
+
+# Optional: also use the White Tree of Gondor as your Omarchy About logo
+omarchy branding about ~/.config/fastfetch/tree-of-gondor.txt
+```
 
 ---
 
