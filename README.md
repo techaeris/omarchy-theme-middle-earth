@@ -75,6 +75,10 @@
 | :---: | :---: |
 | ![The Balrog — Shadow & Flame](backgrounds/balrog.jpg) | ![Rivendell — Scenic Landscape Panel](backgrounds/middle_earth_single_09.jpg) |
 
+| Sauron — Double-Exposure Art by Dogan Ural (Left) | Galadriel — Double-Exposure Art by Dogan Ural (Right) |
+| :---: | :---: |
+| ![Sauron — Double-Exposure Art by Dogan Ural](assets/preview-sauron-dogan.webp) | ![Galadriel — Double-Exposure Art by Dogan Ural](assets/preview-galadriel-dogan.webp) |
+
 ---
 
 ## Color Palette
