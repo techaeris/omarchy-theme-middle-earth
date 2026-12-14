@@ -66,6 +66,14 @@
   <em>Ghostty + fastfetch showcasing the active Middle Earth Omarchy 4.6 palette</em>
 </div>
 
+<br />
+
+<div align="center">
+  <img src="assets/lockscreen-preview-1.webp" alt="Optional Middle Earth Lockscreen Explorer Theme (5-Panel Panorama)" width="88%" />
+  <br />
+  <em>Optional <a href="#optional-lockscreen-lockscreen-explorer">Lockscreen Explorer theme</a> over the 5-panel Middle-earth panoramic wallpaper (Khazad-Dûm · Lothlórien · Minas Morgul · Minas Tirith · Mordor)</em>
+</div>
+
 ### Wallpaper Flavors
 
 | Gandalf — Fellowship Edition | Aragorn — Fellowship Edition |
