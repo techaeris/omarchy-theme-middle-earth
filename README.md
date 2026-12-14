@@ -14,7 +14,7 @@
 
 <br />
 
-<img src="assets/hero-showcase.png" alt="Middle Earth Omarchy Theme Showcase" width="100%" />
+<img src="assets/hero-showcase-v2.webp" alt="Middle Earth Omarchy Theme Showcase" width="100%" />
 
 </div>
 
