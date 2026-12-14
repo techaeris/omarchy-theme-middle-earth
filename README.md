@@ -31,6 +31,7 @@
 - **Terminals (Auto-generated from `colors.toml`):** Full 16-color + selection/cursor palettes for **Ghostty**, **Alacritty**, **Foot**, and **Kitty**.
 - **GTK 3 & GTK 4 (`gtk.css` + optional sync hook):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
 - **File Managers (Strata & Flea):** Full live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
+- **Optional Lockscreen Explorer Design ([`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml)):** Custom QML lockscreen design featuring a gilded Lorien Gold pill password box, classical serif 12-hour clock & date, location-based imperial weather, and dynamic `$USER` label.
 - **System & Developer Ecosystem:** Automatically skins **Chromium/Helium** browser chrome, **Qt**, **btop**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting via Omarchy's native template engine.
 
 ---
@@ -208,6 +209,48 @@ omarchy-adapt-wallpapers --watch
 ```
 
 *(Requires `hyprctl`, `jq`, and ImageMagick `magick`; optional `socat` or `python3` for `--watch`.)*
+
+---
+
+## Optional Lockscreen (Lockscreen Explorer)
+
+An optional custom lockscreen design for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) is bundled in [`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml).
+
+<div align="center">
+  <img src="assets/lockscreen-preview-1.webp" alt="Middle Earth Lockscreen Explorer Preview — Panoramic Montage" width="100%" />
+  <br />
+  <em>Middle Earth Lockscreen Explorer theme over the 5-panel Middle-earth panoramic wallpaper</em>
+</div>
+
+<br />
+
+| Saruman Double-Exposure Lockscreen | Argonath Single-Scene Lockscreen |
+| :---: | :---: |
+| ![Middle Earth Lockscreen — Saruman](assets/lockscreen-preview-2.webp) | ![Middle Earth Lockscreen — Argonath](assets/lockscreen-preview-3.webp) |
+
+### Features
+
+- **Active Wallpaper Showcase:** Displays your current Omarchy wallpaper with subtle blur and gentle dimming so portraits, landscapes, and gold frames stay clearly recognizable.
+- **Classical Serif Clock & Lorien Gold Date:** Centered upper-middle translucent forest-slate backdrop (`rgba(21, 27, 26, 0.42)`) with a large serif clock (`Garamond` with automatic fallback to `EB Garamond`, `Cormorant Garamond`, `Cinzel`, `Noto Serif Display`, or `Liberation Serif`) wired directly to Lockscreen Explorer's **12-hour / 24-hour** setting, paired with an uppercase spaced Lorien Gold date (`MONDAY • DECEMBER 14`).
+- **Location-Based Weather (Imperial Default):** Single-line `wttr.in` weather readout (`°F • Condition`) with bounded async timeouts and 30-minute runtime caching so offline boots never hang. Automatically follows the `omarchy.weather` unit (`imperial` / `metric`) in `~/.config/omarchy/shell.json`.
+- **Gilded Pill Password Field & Dynamic `$USER` Badge:** Centered `340×54` pill input (`#151b1a` translucent glass fill, `2px` Lorien Gold `#c8a261` idle border & password dots, Bright Gold `#e8c37e` typing/checking highlight, and Mordor Ember `#d45122` error state with shake feedback), paired with a dynamic spaced uppercase `$USER` label underneath.
+
+### Installing the Optional Lockscreen
+
+```bash
+# 1. Copy the design into Lockscreen Explorer's custom designs directory
+mkdir -p ~/.config/omarchy/lock-designs
+cp lock-designs/MiddleEarth.qml ~/.config/omarchy/lock-designs/MiddleEarth.qml
+
+# 2. Rescan and activate in Lockscreen Explorer
+omarchy-shell lock rescanDesigns
+omarchy-shell lock setDesign my-middleearth
+
+# Optional: preview without locking (press Esc to close)
+omarchy-shell lock previewDesign my-middleearth
+```
+
+*(You can also select **Middle Earth** under **Custom** in Lockscreen Explorer's UI. Toggle 12h/24h time via **Settings → Clock** or `omarchy-shell lock setClockFormat 12|24`, and switch `°F`/`°C` via the `omarchy.weather` `"unit"` setting in `~/.config/omarchy/shell.json`.)*
 
 ---
 
