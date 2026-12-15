@@ -31,7 +31,7 @@
 - **Terminals (Auto-generated from `colors.toml`):** Full 16-color + selection/cursor palettes for **Ghostty**, **Alacritty**, **Foot**, and **Kitty**.
 - **GTK 3 & GTK 4 (`gtk.css` + optional sync hook):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
 - **File Managers (Strata & Flea):** Full live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
-- **Optional Lockscreen Explorer Design ([`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml)):** Custom QML lockscreen design featuring a gilded Lorien Gold pill password box, classical serif 12-hour clock & date, location-based imperial weather, and dynamic `$USER` label.
+- **Optional Lockscreen Explorer Designs ([`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml) & [`lock-designs/MiddleEarthEditorial.qml`](lock-designs/MiddleEarthEditorial.qml)):** Two custom QML lockscreen variants—a **Centered Gilded HUD** and an **Asymmetric Bottom-Left Editorial** layout—both featuring a gilded Lorien Gold pill password box, classical serif 12h/24h clock & date, location-based `°F`/`°C` weather, and dynamic `$USER` indicator.
 - **Optional Extras ([`cursors/Middle-Earth-Gold/`](cursors/Middle-Earth-Gold/) & [`fastfetch/`](fastfetch/)):** Dual XCursor + vector Hyprcursor **Middle-Earth-Gold** cursor theme and a custom **White Tree of Gondor** Fastfetch ASCII layout.
 - **System & Developer Ecosystem:** Automatically skins **Chromium/Helium** browser chrome, **Qt**, **btop**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting via Omarchy's native template engine.
 
@@ -69,10 +69,12 @@
 
 <br />
 
+| Optional Lockscreen — Centered Gilded HUD (`MiddleEarth.qml`) | Optional Lockscreen — Asymmetric Editorial (`MiddleEarthEditorial.qml`) |
+| :---: | :---: |
+| ![Optional Middle Earth Lockscreen — Centered Gilded HUD](assets/lockscreen-preview-1.webp) | ![Optional Middle Earth Editorial Lockscreen — Legolas](assets/lockscreen-editorial-preview.webp) |
+
 <div align="center">
-  <img src="assets/lockscreen-preview-1.webp" alt="Optional Middle Earth Lockscreen Explorer Theme (5-Panel Panorama)" width="88%" />
-  <br />
-  <em>Optional <a href="#optional-lockscreen-lockscreen-explorer">Lockscreen Explorer theme</a> over the 5-panel Middle-earth panoramic wallpaper (Khazad-Dûm · Lothlórien · Minas Morgul · Minas Tirith · Mordor)</em>
+  <em>Two optional <a href="#optional-lockscreen-lockscreen-explorer">Lockscreen Explorer variants</a>: Centered Gilded HUD over the 5-panel panorama &amp; Asymmetric Bottom-Left Editorial over Dogan Ural's Legolas portrait</em>
 </div>
 
 ### Wallpaper Flavors
@@ -223,12 +225,27 @@ omarchy-adapt-wallpapers --watch
 
 ## Optional Lockscreen (Lockscreen Explorer)
 
-An optional custom lockscreen design for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) is bundled in [`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml).
+Two optional custom lockscreen variants for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) are bundled in [`lock-designs/`](lock-designs/) so you can choose between a **Centered Gilded HUD** and an **Asymmetric Bottom-Left Editorial** layout:
+
+| Variant | File | Lockscreen Explorer ID | Best Paired With |
+| :--- | :--- | :--- | :--- |
+| **Middle Earth** *(Centered Gilded HUD)* | [`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml) | `my-middleearth` | Panoramic montages & centered emblem wallpapers |
+| **Middle Earth Editorial** *(Asymmetric Bottom-Left)* | [`lock-designs/MiddleEarthEditorial.qml`](lock-designs/MiddleEarthEditorial.qml) | `my-middleeartheditorial` | Right-aligned character portraits & asymmetric scenic panels |
+
+### Middle Earth Editorial (Asymmetric Bottom-Left)
+
+<div align="center">
+  <img src="assets/lockscreen-editorial-preview.webp" alt="Middle Earth Editorial Lockscreen Explorer Preview — Legolas" width="100%" />
+  <br />
+  <em>Middle Earth Editorial (asymmetric bottom-left layout) over Dogan Ural's Legolas double-exposure portrait</em>
+</div>
+
+### Middle Earth (Centered Gilded HUD)
 
 <div align="center">
   <img src="assets/lockscreen-preview-1.webp" alt="Middle Earth Lockscreen Explorer Preview — Panoramic Montage" width="100%" />
   <br />
-  <em>Middle Earth Lockscreen Explorer theme over the 5-panel Middle-earth panoramic wallpaper</em>
+  <em>Middle Earth Centered Gilded HUD over the 5-panel Middle-earth panoramic wallpaper</em>
 </div>
 
 <br />
@@ -239,27 +256,33 @@ An optional custom lockscreen design for Omarchy's **Lockscreen Explorer** plugi
 
 ### Features
 
-- **Active Wallpaper Showcase:** Displays your current Omarchy wallpaper with subtle blur and gentle dimming so portraits, landscapes, and gold frames stay clearly recognizable.
-- **Classical Serif Clock & Lorien Gold Date:** Centered upper-middle translucent forest-slate backdrop (`rgba(21, 27, 26, 0.42)`) with a large serif clock (`Garamond` with automatic fallback to `EB Garamond`, `Cormorant Garamond`, `Cinzel`, `Noto Serif Display`, or `Liberation Serif`) wired directly to Lockscreen Explorer's **12-hour / 24-hour** setting, paired with an uppercase spaced Lorien Gold date (`MONDAY • DECEMBER 14`).
-- **Location-Based Weather (Imperial Default):** Single-line `wttr.in` weather readout (`°F • Condition`) with bounded async timeouts and 30-minute runtime caching so offline boots never hang. Automatically follows the `omarchy.weather` unit (`imperial` / `metric`) in `~/.config/omarchy/shell.json`.
-- **Gilded Pill Password Field & Dynamic `$USER` Badge:** Centered `340×54` pill input (`#151b1a` translucent glass fill, `2px` Lorien Gold `#c8a261` idle border & password dots, Bright Gold `#e8c37e` typing/checking highlight, and Mordor Ember `#d45122` error state with shake feedback), paired with a dynamic spaced uppercase `$USER` label underneath.
+- **Crisp Active Wallpaper Framing:** Displays your current Omarchy wallpaper with subtle blur and gentle dimming so Dogan Ural's character portraits, landscapes, deep forest-slate stone (`#151b1a`), and antique gold frames stay vivid and legible.
+- **Classical Serif Clock, Date & Weather:** Uses `Garamond` (with automatic fallback to `EB Garamond`, `Cormorant Garamond`, `Cinzel`, `Noto Serif Display`, or `Liberation Serif`) wired directly to Lockscreen Explorer's **12-hour / 24-hour** setting, paired with single-line IP-auto-located `wttr.in` weather (`°F`/`°C`, cached 30 minutes with bounded timeouts so offline boots never hang, automatically following `omarchy.weather` in `~/.config/omarchy/shell.json`).
+  - **Centered Gilded HUD (`MiddleEarth.qml`):** Centered translucent forest-slate header card (`rgba(21, 27, 26, 0.42)`) with uppercase spaced Lorien Gold date (`MONDAY • DECEMBER 14`) and `340×54` gilded pill password box above a dynamic spaced uppercase `$USER` label.
+  - **Asymmetric Editorial (`MiddleEarthEditorial.qml`):** Lower-left editorial clock, vertical Lorien Gold (`#c8a261`) accent rule beside the day/date/weather stack, `300×48` gilded pill password box (`🔒 Password` placeholder + `Enter to unlock • Esc to clear` hint), top-left `◆ $USER · MIDDLE EARTH` status line, and top-right `🔒 LOCKED` badge.
+- **Middle Earth Interactive States:** Translucent `#151b1a` glass password input with `2px` Lorien Gold (`#c8a261`) idle border & password dots, Bright Gold (`#e8c37e`) active/typing border, and Mordor Ember (`#d45122`) error border with shake feedback.
 
-### Installing the Optional Lockscreen
+### Installing the Optional Lockscreens
 
 ```bash
-# 1. Copy the design into Lockscreen Explorer's custom designs directory
+# 1. Copy one or both designs into Lockscreen Explorer's custom designs directory
 mkdir -p ~/.config/omarchy/lock-designs
-cp lock-designs/MiddleEarth.qml ~/.config/omarchy/lock-designs/MiddleEarth.qml
+cp lock-designs/MiddleEarth.qml ~/.config/omarchy/lock-designs/
+cp lock-designs/MiddleEarthEditorial.qml ~/.config/omarchy/lock-designs/
 
-# 2. Rescan and activate in Lockscreen Explorer
+# 2. Rescan custom designs in Lockscreen Explorer
 omarchy-shell lock rescanDesigns
-omarchy-shell lock setDesign my-middleearth
 
-# Optional: preview without locking (press Esc to close)
+# 3. Activate your preferred variant:
+omarchy-shell lock setDesign my-middleearth            # Centered Gilded HUD
+omarchy-shell lock setDesign my-middleeartheditorial   # Asymmetric Bottom-Left Editorial
+
+# Optional: preview either variant without locking (press Esc to close)
 omarchy-shell lock previewDesign my-middleearth
+omarchy-shell lock previewDesign my-middleeartheditorial
 ```
 
-*(You can also select **Middle Earth** under **Custom** in Lockscreen Explorer's UI. Toggle 12h/24h time via **Settings → Clock** or `omarchy-shell lock setClockFormat 12|24`, and switch `°F`/`°C` via the `omarchy.weather` `"unit"` setting in `~/.config/omarchy/shell.json`.)*
+*(You can also pick **Middle Earth** or **Middle Earth Editorial** under **Custom** in Lockscreen Explorer's UI. Toggle 12h/24h time via **Settings → Clock** or `omarchy-shell lock setClockFormat 12|24`, and switch `°F`/`°C` via the `omarchy.weather` `"unit"` setting in `~/.config/omarchy/shell.json`.)*
 
 ---
 
