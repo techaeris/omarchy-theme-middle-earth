@@ -31,7 +31,7 @@ for f in colors.toml hyprland.lua shell.toml gtk.css strata.toml; do
   fi
 done
 
-# Copy all 58 wallpapers (4 panoramas + 19 alternating singles + 19 Dogan Ural double-exposure character artworks + 2 emblems + 14 custom character portraits)
+# Copy all 59 wallpapers (4 panoramas + 19 alternating singles + 1 widescreen Gondor landscape + 19 Dogan Ural double-exposure character artworks + 2 emblems + 14 custom character portraits)
 for img in "$SCRIPT_DIR/backgrounds/"*; do
   [[ -f "$img" ]] && cp "$img" "$THEME_DEST/backgrounds/"
 done
@@ -84,7 +84,7 @@ echo "To activate the theme:"
 echo "  1. Run:   omarchy theme set \"Middle Earth\""
 echo "  2. Or open the Theme Picker with: Super + Ctrl + Shift + Space"
 echo ""
-echo "To cycle through all 58 wallpapers (4 panoramas + 19 singles + 19 Dogan Ural character artworks + 2 emblems + 14 custom character portraits):"
+echo "To cycle through all 59 wallpapers (4 panoramas + 19 singles + 1 widescreen Gondor landscape + 19 Dogan Ural character artworks + 2 emblems + 14 custom character portraits):"
 echo "  - Run:    omarchy theme bg next"
 echo "  - Or press: Super + Ctrl + Space (Background Switcher)"
 echo ""
