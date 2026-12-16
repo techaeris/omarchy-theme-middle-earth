@@ -368,4 +368,5 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 
 ## License
 
-The theme configuration files, color definitions, hooks, and install scripts are released under the [MIT License](LICENSE). All rights to both the scenic Middle-earth landscape paintings and the double-exposure Middle-earth character artworks featured in this repository belong exclusively to **Dogan Ural**.
+- **Theme & Bundled Assets ([MIT License](LICENSE)):** Theme configuration files, color palette definitions, CSS/TOML/Lua stylesheets, hooks, scripts, Lockscreen Explorer presets (`lock-designs/`), `Middle-Earth-Gold` cursors (`cursors/Middle-Earth-Gold/`), and `fastfetch` art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
+- **Wallpaper Attribution:** Wallpaper artwork featuring or inspired by the illustrations of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)) is included for personal desktop customization with full artist credit. All rights to both the scenic Middle-earth landscape paintings and the double-exposure Middle-earth character artworks featured in this repository belong exclusively to **Dogan Ural**.
