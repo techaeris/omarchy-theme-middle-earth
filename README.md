@@ -28,12 +28,10 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 
 ### What Is Themed
 
-- **Hyprland (`hyprland.lua` & `colors.toml`):** Antique Lorien gold → Elven silver → Deep River Teal `45deg` active border gradient, dark stone inactive borders, subtle stone/glass blur, and deep drop shadows.
-- **Omarchy 4.6 Shell (`shell.toml`):** Skins the top bar, app launcher, Omarchy menu, notifications, OSD, polkit dialogs, carousel background switcher, and lockscreen with dark forest-slate surfaces, Elven silver borders, and Lorien gold focus rings.
-- **Terminals (Auto-generated from `colors.toml`):** Full 16-color + selection/cursor palettes for **Ghostty**, **Alacritty**, **Foot**, and **Kitty**.
-- **GTK 3 & GTK 4 (`gtk.css` + optional sync hook):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
+- **Hyprland & Terminals (Auto-generated from [`colors.toml`](colors.toml)):** Native Omarchy 4.6 active/inactive borders and full 16-color + selection/cursor palettes for **Ghostty**, **Alacritty**, **Foot**, and **Kitty**.
+- **Omarchy 4.6 Shell ([`shell.toml`](shell.toml)):** Skins the top bar, app launcher, Omarchy menu, notifications, OSD, polkit dialogs, carousel background switcher, and lockscreen with dark forest-slate surfaces, Elven silver borders, and Lorien gold focus rings.
+- **GTK 3 & GTK 4 ([`gtk.css`](gtk.css)):** Cohesive dark forest-slate window backgrounds, raised stone cards, river-teal selections, and gold accents across GTK apps and dialogs.
 - **File Managers (Strata & Flea):** Full live **Omarchy Quattro** theme sync out of the box for both **Strata** and **Flea**, plus a standalone [`strata.toml`](strata.toml) custom palette for Strata's theme library.
-- **Optional Lockscreen Explorer Designs ([`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml) & [`lock-designs/MiddleEarthEditorial.qml`](lock-designs/MiddleEarthEditorial.qml)):** Two custom QML lockscreen variants—a **Centered Gilded HUD** and an **Asymmetric Bottom-Left Editorial** layout—both featuring a gilded Lorien Gold pill password box, classical serif 12h/24h clock & date, location-based `°F`/`°C` weather, and dynamic `$USER` indicator.
 - **Optional Extras ([`cursors/Middle-Earth-Gold/`](cursors/Middle-Earth-Gold/) & [`fastfetch/`](fastfetch/)):** Dual XCursor + vector Hyprcursor **Middle-Earth-Gold** cursor theme and a custom **White Tree of Gondor** Fastfetch ASCII layout.
 - **System & Developer Ecosystem:** Automatically skins **Chromium/Helium** browser chrome, **Qt**, **btop**, **Neovim**, **Helix**, **VS Code**, **Obsidian**, **fcitx5**, and RGB keyboard backlighting via Omarchy's native template engine.
 
@@ -59,7 +57,7 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
 
-| Background Switcher (60 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| Background Switcher (49 Wallpapers) | Strata File Manager & Ghostty Terminal |
 | :---: | :---: |
 | ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
 
@@ -69,21 +67,7 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
   <em>Ghostty + fastfetch showcasing the active Middle Earth Omarchy 4.6 palette</em>
 </div>
 
-<br />
-
-| Optional Lockscreen — Centered Gilded HUD (`MiddleEarth.qml`) | Optional Lockscreen — Asymmetric Editorial (`MiddleEarthEditorial.qml`) |
-| :---: | :---: |
-| ![Optional Middle Earth Lockscreen — Centered Gilded HUD](assets/lockscreen-preview-1.webp) | ![Optional Middle Earth Editorial Lockscreen — Legolas](assets/lockscreen-editorial-preview.webp) |
-
-<div align="center">
-  <em>Two optional <a href="#optional-lockscreen-lockscreen-explorer">Lockscreen Explorer variants</a>: Centered Gilded HUD over the 5-panel panorama &amp; Asymmetric Bottom-Left Editorial over Dogan Ural's Legolas portrait</em>
-</div>
-
 ### Wallpaper Flavors
-
-| Gandalf — Fellowship Edition | Aragorn — Fellowship Edition |
-| :---: | :---: |
-| ![Gandalf — Fellowship Edition](backgrounds/gandalf.jpg) | ![Aragorn — Fellowship Edition](backgrounds/aragorn.jpg) |
 
 | The Balrog — Shadow & Flame | Rivendell — Scenic Landscape Panel |
 | :---: | :---: |
@@ -122,7 +106,7 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 
 ---
 
-## Wallpaper Collection (`60 × 2880×1800` 16:10 Wallpapers)
+## Wallpaper Collection (`49 × 2880×1800` 16:10 Wallpapers)
 
 Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
@@ -132,7 +116,7 @@ Each panorama arranges five portrait paintings side-by-side separated by thin ca
 1. `middle_earth_pan_1.jpg` — **Argonath · Bree · Caradhras · Doors of Durin · Edoras**
 2. `middle_earth_pan_2.jpg` — **Esgaroth · Fangorn · Grey Havens · Helm's Deep · Isengard**
 3. `middle_earth_pan_3.jpg` — **Khazad-Dûm · Lothlórien · Minas Morgul · Minas Tirith · Mordor**
-4. `middle_earth_pan_4.jpg` — **Moria · Mount Doom · Pelennor Fields · Rivendell · The Shire**
+4. `middle_earth_pan_4.webp` — **Moria · Mount Doom · Pelennor Fields · Rivendell · The Shire**
 
 ### 19 Alternating Asymmetric Single-Scene Wallpapers
 Ten **Image-Right / Typography-Left** (odd) and nine **Image-Left / Typography-Right** (even) compositions featuring full-height uncropped portraits in antique gold Elven corner frames over textured ancient slate stone with chiseled gold serif lettering and Elven knotwork:
@@ -192,111 +176,16 @@ Alternating **Artwork-Right / Typography-Left** and **Artwork-Left / Typography-
 
 ### 2 Custom Middle Earth Omarchy Theme Emblem Wallpapers
 - `middle-earth-omarchy-theme-built-by-techaeris.jpg` — **Middle Earth · Omarchy Community Theme Emblem** (centered Doors-of-Durin Arch & White Tree crest framed in antique Lorien gold on deep forest-slate stone)
-- `techaeris.png` — **Techaeris · Middle Earth Omarchy Community Theme Emblem** (centered emerald phoenix crest inside the Doors-of-Durin Arch & golden White Tree on deep forest-slate stone, `2880×1800` · `400 PPI`)
+- `techaeris.webp` — **Techaeris · Middle Earth Omarchy Community Theme Emblem** (centered emerald phoenix crest inside the Doors-of-Durin Arch & golden White Tree on deep forest-slate stone, `2880×1800`)
 
-### 14 Custom Middle-earth Character Portrait Wallpapers (`2880×1800` · `400 PPI`)
-Custom character designs created for this theme—featuring the Fellowship of the Ring, rulers, and creatures/foes—framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
+### 3 Custom Middle-earth Character Wallpapers (`2880×1800`)
+Custom creature and character artwork framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
 
 | File | Character | Layout |
 | :--- | :--- | :--- |
-| `aragorn.jpg` | **Aragorn** | Portrait Left · Typography Right |
-| `balrog.jpg` | **The Balrog** | Portrait Left · Typography Right |
-| `boromir.jpg` | **Boromir** | Portrait Left · Typography Right |
-| `frodo-baggins.jpg` | **Frodo Baggins** | Portrait Left · Typography Right |
-| `galadriel.jpg` | **Galadriel** | Portrait Left · Typography Right |
-| `gandalf.jpg` | **Gandalf** | Portrait Right · Typography Left |
-| `gimli.jpg` | **Gimli** | Portrait Right · Typography Left |
-| `gollum.jpg` | **Gollum** | Portrait Right · Typography Left |
-| `legolas.jpg` | **Legolas** | Portrait Right · Typography Left |
-| `meriadoc-brandybuck.jpg` | **Meriadoc Brandybuck** | Portrait Left · Typography Right |
-| `peregrin-took.jpg` | **Peregrin Took** | Portrait Right · Typography Left |
-| `samwise-gamgee.jpg` | **Samwise Gamgee** | Portrait Right · Typography Left |
-| `sauron.jpg` | **Sauron** | Portrait Right · Typography Left |
-| `witch-king.jpg` | **The Witch-king** | Portrait Left · Typography Right |
-
----
-
-## Multi-Monitor & Aspect-Ratio Support
-
-All 60 source wallpapers are mastered at `2880×1800` (16:10) so 16:10 displays render them natively with zero modification. When paired with external or ultrawide displays of a different aspect ratio (**16:9**, **21:9**, **32:9**, or rotated portrait monitors), [`scripts/adapt-wallpapers.sh`](scripts/adapt-wallpapers.sh) automatically preserves 100% of the artwork, scene titles, and Dogan Ural's original artist attribution without cropping or stretching:
-
-- **Dynamic Monitor Detection:** Queries every active output via `hyprctl monitors -j` (accounting for resolution and rotation `transform`)—no hardcoded display names required.
-- **Native Displays Untouched:** Any monitor matching the source wallpaper's aspect ratio keeps the original file directly.
-- **Seamless Borderless Edge Blending:** For mismatched monitors, generates and caches exact target-resolution canvases in `~/.cache/omarchy-bg-adapted/` by smoothly extending the source wallpaper's outer edges to fill the display with zero visible seams, borders, or divider lines.
-- **Broad Daemon Support & Hotplug Mode:** Automatically integrates with Omarchy 4.6+ (`omarchy-shell`), `swww`, `hyprpaper`, and `swaybg`, is wired into Omarchy theme/wallpaper hooks (`hooks/theme-set` and `hooks/bg-next`) by `./install.sh`, and supports live monitor hotplug events via:
-
-```bash
-# Adapt once for currently connected displays
-omarchy-adapt-wallpapers
-
-# Watch Hyprland IPC (.socket2.sock) for monitor hotplug events
-omarchy-adapt-wallpapers --watch
-```
-
-*(Requires `hyprctl`, `jq`, and ImageMagick `magick`; optional `socat` or `python3` for `--watch`.)*
-
----
-
-## Optional Lockscreen (Lockscreen Explorer)
-
-Two optional custom lockscreen variants for Omarchy's **Lockscreen Explorer** plugin (`io.github.sirjul1337.lock-explorer`) are bundled in [`lock-designs/`](lock-designs/) so you can choose between a **Centered Gilded HUD** and an **Asymmetric Bottom-Left Editorial** layout:
-
-| Variant | File | Lockscreen Explorer ID | Best Paired With |
-| :--- | :--- | :--- | :--- |
-| **Middle Earth** *(Centered Gilded HUD)* | [`lock-designs/MiddleEarth.qml`](lock-designs/MiddleEarth.qml) | `my-middleearth` | Panoramic montages & centered emblem wallpapers |
-| **Middle Earth Editorial** *(Asymmetric Bottom-Left)* | [`lock-designs/MiddleEarthEditorial.qml`](lock-designs/MiddleEarthEditorial.qml) | `my-middleeartheditorial` | Right-aligned character portraits & asymmetric scenic panels |
-
-### Middle Earth Editorial (Asymmetric Bottom-Left)
-
-<div align="center">
-  <img src="assets/lockscreen-editorial-preview.webp" alt="Middle Earth Editorial Lockscreen Explorer Preview — Legolas" width="100%" />
-  <br />
-  <em>Middle Earth Editorial (asymmetric bottom-left layout) over Dogan Ural's Legolas double-exposure portrait</em>
-</div>
-
-### Middle Earth (Centered Gilded HUD)
-
-<div align="center">
-  <img src="assets/lockscreen-preview-1.webp" alt="Middle Earth Lockscreen Explorer Preview — Panoramic Montage" width="100%" />
-  <br />
-  <em>Middle Earth Centered Gilded HUD over the 5-panel Middle-earth panoramic wallpaper</em>
-</div>
-
-<br />
-
-| Saruman Double-Exposure Lockscreen | Argonath Single-Scene Lockscreen |
-| :---: | :---: |
-| ![Middle Earth Lockscreen — Saruman](assets/lockscreen-preview-2.webp) | ![Middle Earth Lockscreen — Argonath](assets/lockscreen-preview-3.webp) |
-
-### Features
-
-- **Crisp Active Wallpaper Framing:** Displays your current Omarchy wallpaper with subtle blur and gentle dimming so Dogan Ural's character portraits, landscapes, deep forest-slate stone (`#151b1a`), and antique gold frames stay vivid and legible.
-- **Classical Serif Clock, Date & Weather:** Uses `Garamond` (with automatic fallback to `EB Garamond`, `Cormorant Garamond`, `Cinzel`, `Noto Serif Display`, or `Liberation Serif`) wired directly to Lockscreen Explorer's **12-hour / 24-hour** setting, paired with single-line IP-auto-located `wttr.in` weather (`°F`/`°C`, cached 30 minutes with bounded timeouts so offline boots never hang, automatically following `omarchy.weather` in `~/.config/omarchy/shell.json`).
-  - **Centered Gilded HUD (`MiddleEarth.qml`):** Centered translucent forest-slate header card (`rgba(21, 27, 26, 0.42)`) with uppercase spaced Lorien Gold date (`MONDAY • DECEMBER 14`) and `340×54` gilded pill password box above a dynamic spaced uppercase `$USER` label.
-  - **Asymmetric Editorial (`MiddleEarthEditorial.qml`):** Lower-left editorial clock, vertical Lorien Gold (`#c8a261`) accent rule beside the day/date/weather stack, `300×48` gilded pill password box (`🔒 Password` placeholder + `Enter to unlock • Esc to clear` hint), top-left `◆ $USER · MIDDLE EARTH` status line, and top-right `🔒 LOCKED` badge.
-- **Middle Earth Interactive States:** Translucent `#151b1a` glass password input with `2px` Lorien Gold (`#c8a261`) idle border & password dots, Bright Gold (`#e8c37e`) active/typing border, and Mordor Ember (`#d45122`) error border with shake feedback.
-
-### Installing the Optional Lockscreens
-
-```bash
-# 1. Copy one or both designs into Lockscreen Explorer's custom designs directory
-mkdir -p ~/.config/omarchy/lock-designs
-cp lock-designs/MiddleEarth.qml ~/.config/omarchy/lock-designs/
-cp lock-designs/MiddleEarthEditorial.qml ~/.config/omarchy/lock-designs/
-
-# 2. Rescan custom designs in Lockscreen Explorer
-omarchy-shell lock rescanDesigns
-
-# 3. Activate your preferred variant:
-omarchy-shell lock setDesign my-middleearth            # Centered Gilded HUD
-omarchy-shell lock setDesign my-middleeartheditorial   # Asymmetric Bottom-Left Editorial
-
-# Optional: preview either variant without locking (press Esc to close)
-omarchy-shell lock previewDesign my-middleearth
-omarchy-shell lock previewDesign my-middleeartheditorial
-```
-
-*(You can also pick **Middle Earth** or **Middle Earth Editorial** under **Custom** in Lockscreen Explorer's UI. Toggle 12h/24h time via **Settings → Clock** or `omarchy-shell lock setClockFormat 12|24`, and switch `°F`/`°C` via the `omarchy.weather` `"unit"` setting in `~/.config/omarchy/shell.json`.)*
+| `balrog.jpg` | **The Balrog** | Artwork Left · Typography Right |
+| `gollum.jpg` | **Gollum** | Artwork Right · Typography Left |
+| `witch-king.jpg` | **The Witch-king** | Artwork Left · Typography Right |
 
 ---
 
@@ -347,38 +236,29 @@ omarchy branding about ~/.config/fastfetch/tree-of-gondor.txt
 
 ## Installation
 
-### Option 1: Full Installer Script (Recommended — includes Hyprland shadows/blur, multi-monitor adapter, GTK 3/4 hook & Strata palette)
-
-```bash
-git clone https://github.com/techaeris/omarchy-theme-middle-earth.git
-cd omarchy-theme-middle-earth
-./install.sh
-omarchy theme set "Middle Earth"
-```
-
-### Option 2: Native Omarchy 4.6 One-Line Theme Install
+### Native Omarchy 4.6 One-Line Theme Install
 
 ```bash
 omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 ```
 
-*(Note: For security, `omarchy theme install` omits `.lua` files from cloned repositories and regenerates `hyprland.lua` automatically from `colors.toml`. Use Option 1 if you also want the custom stone blur/shadow `hyprland.lua`, the GTK 3/4 sync hook, and the standalone Strata palette installed automatically.)*
+*(Built on Omarchy 4.6's native `colors.toml` template engine with zero `.lua` or terminal overrides—`omarchy theme install` installs the full palette, shell styling, and all 49 wallpapers cleanly out of the box.)*
 
 ### Cycling Wallpapers
 
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
-- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 60 wallpapers.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 49 wallpapers.
 
 ---
 
 ## Artwork Attribution & Credits
 
-- **Scenic Middle-earth Landscape Paintings & Double-Exposure Character Artworks (4 Panoramas, 19 Single-Scene Landscapes, 1 Widescreen Gondor Landscape & 20 Double-Exposure Character Wallpapers):** The scenic Middle-earth landscape paintings (`middle_earth_pan_1–4.jpg`, `middle_earth_single_01–19.jpg`, and `gondor-dogan.jpg`, which also inspired this theme's color palette) and the double-exposure Middle-earth character artworks (`aragorn-dogan.png` through `witch-king-dogan.png`) were created by **Dogan Ural**. Every wallpaper featuring Dogan Ural's work was carefully framed to preserve 100% of the original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
-- **Custom Character & Emblem Wallpapers (14 Character Portraits & 2 Theme Emblems):** The additional Fellowship of the Ring, rulers, and creatures/foes character wallpapers (`aragorn.jpg` through `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpapers (`middle-earth-omarchy-theme-built-by-techaeris.jpg` and `techaeris.png`), are custom designs created specifically for this theme.
+- **Scenic Middle-earth Landscape Paintings & Double-Exposure Character Artworks (4 Panoramas, 19 Single-Scene Landscapes, 1 Widescreen Gondor Landscape & 20 Double-Exposure Character Wallpapers):** The scenic Middle-earth landscape paintings (`middle_earth_pan_1–3.jpg`, `middle_earth_pan_4.webp`, `middle_earth_single_01–19.jpg`, and `gondor-dogan.jpg`, which also inspired this theme's color palette) and the double-exposure Middle-earth character artworks (`aragorn-dogan.png` through `witch-king-dogan.png`) were created by **Dogan Ural**. Every wallpaper featuring Dogan Ural's work was carefully framed to preserve 100% of the original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+- **Custom Character & Emblem Wallpapers (3 Character Artworks & 2 Theme Emblems):** The additional creature/foe wallpapers (`balrog.jpg`, `gollum.jpg`, and `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpapers (`middle-earth-omarchy-theme-built-by-techaeris.jpg` and `techaeris.webp`), are custom designs created specifically for this theme.
 
 ---
 
 ## License
 
-- **Theme & Bundled Assets ([MIT License](LICENSE)):** Theme configuration files, color palette definitions, CSS/TOML/Lua stylesheets, hooks, scripts, Lockscreen Explorer presets (`lock-designs/`), `Middle-Earth-Gold` cursors (`cursors/Middle-Earth-Gold/`), and `fastfetch` art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
+- **Theme & Bundled Assets ([MIT License](LICENSE)):** Theme configuration files, color palette definitions, CSS/TOML stylesheets, `Middle-Earth-Gold` cursors (`cursors/Middle-Earth-Gold/`), and `fastfetch` art (`fastfetch/`) are released under the **MIT License** ([`LICENSE`](LICENSE)).
 - **Wallpaper Attribution:** Wallpaper artwork featuring or inspired by the illustrations of **Dogan Ural** ([`@doganuraldesign`](https://x.com/doganuraldesign)) is included for personal desktop customization with full artist credit. All rights to both the scenic Middle-earth landscape paintings and the double-exposure Middle-earth character artworks featured in this repository belong exclusively to **Dogan Ural**.
