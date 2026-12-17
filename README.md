@@ -233,6 +233,14 @@ omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 
 ---
 
+## Optional Companion Extras
+
+To keep this theme repository 100% code-free and compliant with Omarchy's community registry, optional extras live in the companion repository: **[`techaeris/omarchy-theme-extras/middle-earth`](https://github.com/techaeris/omarchy-theme-extras/tree/main/middle-earth)**.
+
+There you'll find the optional **Lockscreen Explorer** designs (`MiddleEarth.qml`, `MiddleEarthEditorial.qml`), optional `hyprland.lua` stone blur/shadow rules, multi-monitor wallpaper adaptation script (`adapt-wallpapers.sh`), GTK 3/4 sync & auto-cursor hooks, additional optional character/portrait wallpapers, and manual setup instructions.
+
+---
+
 ## Artwork Attribution & Credits
 
 - **Scenic Middle-earth Landscape Paintings & Double-Exposure Artworks (4 Panoramas, 19 Single-Scene Landscapes, 1 Widescreen Gondor Landscape & 3 Double-Exposure Creature/Armored Wallpapers):** The scenic Middle-earth landscape paintings (`middle_earth_pan_1–3.jpg`, `middle_earth_pan_4.webp`, `middle_earth_single_01–19.jpg`, and `gondor-dogan.jpg`, which also inspired this theme's color palette) and the double-exposure Middle-earth creature/armored artworks (`gollum-dogan.png`, `sauron-dogan.png`, and `witch-king-dogan.png`) were created by **Dogan Ural**. Every wallpaper featuring Dogan Ural's work was carefully framed to preserve 100% of the original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
