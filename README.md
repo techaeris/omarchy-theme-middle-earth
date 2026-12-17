@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 | :---: | :---: |
 | ![Omarchy Menu](assets/screenshots/screenshot-01.png) | ![App Launcher](assets/screenshots/screenshot-02.png) |
 
-| Background Switcher (49 Wallpapers) | Strata File Manager & Ghostty Terminal |
+| Background Switcher (31 Wallpapers) | Strata File Manager & Ghostty Terminal |
 | :---: | :---: |
 | ![Background Switcher](assets/screenshots/screenshot-03.png) | ![Strata and Ghostty](assets/screenshots/screenshot-04.png) |
 
@@ -73,9 +73,9 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 | :---: | :---: |
 | ![The Balrog — Shadow & Flame](backgrounds/balrog.jpg) | ![Rivendell — Scenic Landscape Panel](backgrounds/middle_earth_single_09.jpg) |
 
-| Sauron — Double-Exposure Art by Dogan Ural (Left) | Galadriel — Double-Exposure Art by Dogan Ural (Right) |
+| Sauron — Double-Exposure Art by Dogan Ural | The Witch-king — Double-Exposure Art by Dogan Ural |
 | :---: | :---: |
-| ![Sauron — Double-Exposure Art by Dogan Ural](assets/preview-sauron-dogan.webp) | ![Galadriel — Double-Exposure Art by Dogan Ural](assets/preview-galadriel-dogan.webp) |
+| ![Sauron — Double-Exposure Art by Dogan Ural](assets/preview-sauron-dogan.webp) | ![The Witch-king — Double-Exposure Art by Dogan Ural](assets/preview-witch-king-dogan.webp) |
 
 <div align="center">
   <img src="assets/preview-gondor-dogan.webp" alt="Gondor — Widescreen Scenic Landscape by Dogan Ural" width="88%" />
@@ -106,7 +106,7 @@ https://github.com/user-attachments/assets/47d5db92-e9b3-4d0b-b2ed-203065d65c28
 
 ---
 
-## Wallpaper Collection (`49 × 2880×1800` 16:10 Wallpapers)
+## Wallpaper Collection (`31 × 2880×1800` 16:10 Wallpapers)
 
 Every wallpaper in [`backgrounds/`](backgrounds/) is mastered at crisp `2880×1800` (16:10) with **zero cropping** so every vertical detail, scene title, and original artist credit remains 100% intact on both 16:10 laptops and 16:9 external monitors.
 
@@ -148,44 +148,26 @@ A full-width widescreen gallery card framing **Dogan Ural's** panoramic **Gondor
 
 - `gondor-dogan.jpg` — **Gondor (Minas Tirith)** *(Widescreen Framed Gallery Edition · Bottom-Right Middle Earth Branding)*
 
-### 20 Dogan Ural Double-Exposure Character Wallpapers (`2880×1800` · `400 PPI`)
-Alternating **Artwork-Right / Typography-Left** and **Artwork-Left / Typography-Right** framed gallery cards showcasing **Dogan Ural's** 3:4 double-exposure Middle-earth character artworks (`1140×1520` uncropped in a crisp `2px` Lorien Gold frame) set over textured deep forest-slate stone (`#151b1a`) inside an ornate Lorien Gold corner-flourish border:
+### 3 Dogan Ural Double-Exposure Creature & Armored Artworks (`2880×1800` · `400 PPI`)
+Framed gallery cards showcasing **Dogan Ural's** 3:4 double-exposure Middle-earth creature and armored artworks (`1140×1520` uncropped in a crisp `2px` Lorien Gold frame) set over textured deep forest-slate stone (`#151b1a`) inside an ornate Lorien Gold corner-flourish border:
 
-| File | Character / Subject | Layout |
+| File | Subject | Layout |
 | :--- | :--- | :--- |
-| `aragorn-dogan.png` | **Aragorn** | Artwork Right · Typography Left |
-| `arwen-dogan.png` | **Arwen** | Artwork Left · Typography Right |
-| `bilbo-dogan.png` | **Bilbo** | Artwork Right · Typography Left |
-| `boromir-dogan.png` | **Boromir** | Artwork Left · Typography Right |
-| `elrond-dogan.png` | **Elrond** | Artwork Right · Typography Left |
-| `eowyn-dogan.png` | **Éowyn** | Artwork Left · Typography Right |
-| `faramir-dogan.png` | **Faramir** | Artwork Right · Typography Left |
-| `frodo-dogan.png` | **Frodo** | Artwork Left · Typography Right |
-| `galadriel-dogan.png` | **Galadriel** | Artwork Right · Typography Left |
-| `gandalf-dogan.png` | **Gandalf** | Artwork Left · Typography Right |
-| `gimli-dogan.png` | **Gimli** | Artwork Right · Typography Left |
 | `gollum-dogan.png` | **Gollum** | Artwork Left · Typography Right |
-| `legolas-dogan.png` | **Legolas** | Artwork Right · Typography Left |
-| `samwise-dogan.png` | **Samwise** | Artwork Left · Typography Right |
-| `saruman-dogan.png` | **Saruman** | Artwork Right · Typography Left |
 | `sauron-dogan.png` | **Sauron** | Artwork Left · Typography Right |
-| `theoden-dogan.png` | **Théoden** | Artwork Right · Typography Left |
-| `thranduil-dogan.png` | **Thranduil** | Artwork Left · Typography Right |
-| `tolkien-dogan.png` | **J.R.R. Tolkien** | Artwork Right · Typography Left |
 | `witch-king-dogan.png` | **The Witch-king** | Artwork Left · Typography Right |
 
 ### 2 Custom Middle Earth Omarchy Theme Emblem Wallpapers
 - `middle-earth-omarchy-theme-built-by-techaeris.jpg` — **Middle Earth · Omarchy Community Theme Emblem** (centered Doors-of-Durin Arch & White Tree crest framed in antique Lorien gold on deep forest-slate stone)
 - `techaeris.webp` — **Techaeris · Middle Earth Omarchy Community Theme Emblem** (centered emerald phoenix crest inside the Doors-of-Durin Arch & golden White Tree on deep forest-slate stone, `2880×1800`)
 
-### 3 Custom Middle-earth Character Wallpapers (`2880×1800`)
-Custom creature and character artwork framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
+### 2 Custom Middle-earth Creature Wallpapers (`2880×1800`)
+Custom creature artwork framed in antique gold Elven corner borders over deep forest-slate stone with chiseled `MIDDLE EARTH` typography and lore titles:
 
-| File | Character | Layout |
+| File | Creature | Layout |
 | :--- | :--- | :--- |
 | `balrog.jpg` | **The Balrog** | Artwork Left · Typography Right |
 | `gollum.jpg` | **Gollum** | Artwork Right · Typography Left |
-| `witch-king.jpg` | **The Witch-king** | Artwork Left · Typography Right |
 
 ---
 
@@ -242,19 +224,19 @@ omarchy branding about ~/.config/fastfetch/tree-of-gondor.txt
 omarchy theme install https://github.com/techaeris/omarchy-theme-middle-earth
 ```
 
-*(Built on Omarchy 4.6's native `colors.toml` template engine with zero `.lua` or terminal overrides—`omarchy theme install` installs the full palette, shell styling, and all 49 wallpapers cleanly out of the box.)*
+*(Built on Omarchy 4.6's native `colors.toml` template engine with zero `.lua` or terminal overrides—`omarchy theme install` installs the full palette, shell styling, and all 31 wallpapers cleanly out of the box.)*
 
 ### Cycling Wallpapers
 
 - Press **`Super + Ctrl + Space`** to open Omarchy's visual background carousel switcher.
-- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 49 wallpapers.
+- Run **`omarchy theme bg next`** (or bind it to `Super + Alt + W` in `~/.config/hypr/bindings.lua`) to cycle through all 31 wallpapers.
 
 ---
 
 ## Artwork Attribution & Credits
 
-- **Scenic Middle-earth Landscape Paintings & Double-Exposure Character Artworks (4 Panoramas, 19 Single-Scene Landscapes, 1 Widescreen Gondor Landscape & 20 Double-Exposure Character Wallpapers):** The scenic Middle-earth landscape paintings (`middle_earth_pan_1–3.jpg`, `middle_earth_pan_4.webp`, `middle_earth_single_01–19.jpg`, and `gondor-dogan.jpg`, which also inspired this theme's color palette) and the double-exposure Middle-earth character artworks (`aragorn-dogan.png` through `witch-king-dogan.png`) were created by **Dogan Ural**. Every wallpaper featuring Dogan Ural's work was carefully framed to preserve 100% of the original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
-- **Custom Character & Emblem Wallpapers (3 Character Artworks & 2 Theme Emblems):** The additional creature/foe wallpapers (`balrog.jpg`, `gollum.jpg`, and `witch-king.jpg`), along with the Middle Earth Omarchy Theme emblem wallpapers (`middle-earth-omarchy-theme-built-by-techaeris.jpg` and `techaeris.webp`), are custom designs created specifically for this theme.
+- **Scenic Middle-earth Landscape Paintings & Double-Exposure Artworks (4 Panoramas, 19 Single-Scene Landscapes, 1 Widescreen Gondor Landscape & 3 Double-Exposure Creature/Armored Wallpapers):** The scenic Middle-earth landscape paintings (`middle_earth_pan_1–3.jpg`, `middle_earth_pan_4.webp`, `middle_earth_single_01–19.jpg`, and `gondor-dogan.jpg`, which also inspired this theme's color palette) and the double-exposure Middle-earth creature/armored artworks (`gollum-dogan.png`, `sauron-dogan.png`, and `witch-king-dogan.png`) were created by **Dogan Ural**. Every wallpaper featuring Dogan Ural's work was carefully framed to preserve 100% of the original artwork, scene titles, and artist credits uncropped and unobstructed. Please follow and support Dogan Ural's incredible work on X: **[https://x.com/doganuraldesign](https://x.com/doganuraldesign)**
+- **Custom Creature & Emblem Wallpapers (2 Creature Artworks & 2 Theme Emblems):** The additional creature wallpapers (`balrog.jpg` and `gollum.jpg`), along with the Middle Earth Omarchy Theme emblem wallpapers (`middle-earth-omarchy-theme-built-by-techaeris.jpg` and `techaeris.webp`), are custom designs created specifically for this theme.
 
 ---
 
