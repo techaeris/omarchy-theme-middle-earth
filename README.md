@@ -343,6 +343,20 @@ fastfetch
 omarchy branding about ~/.config/fastfetch/tree-of-gondor.txt
 ```
 
+### Custom ASCII Screensaver
+
+A custom Lorien Gold & Ancient Slate UTF-8 block-art screensaver in [`screensaver/middle-earth.txt`](screensaver/middle-earth.txt) featuring a stylized Lone Mountain / Doors of Durin silhouette beneath a minimal One Ring celestial arc & Stars of Durin, paired with **`MIDDLE EARTH`** block typography sized cleanly for Omarchy 4.6+'s native screensaver without wrapping.
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="Middle Earth — Lorien Gold & Ancient Slate Custom ASCII Screensaver Preview" width="100%" />
+</div>
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/middle-earth.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## Installation
