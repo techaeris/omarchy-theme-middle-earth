@@ -1,0 +1,44 @@
+# Middle Earth — Starship Prompt
+# Minimal prompt mapped to the Middle Earth palette
+# Palette: Base (#151B1A) | Border (#242D29) | Muted (#7D918A) |
+#          Foreground (#D3E1DB) | Accent (#C8A261) | Critical (#E86A3A)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #C8A261)"
+error_symbol = "[❯](dimmed #7D918A)"
+
+[directory]
+style = "#7D918A"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #7D918A"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#E86A3A"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#D3E1DB"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#D3E1DB"
+modified = "[●](#C8A261) "
+untracked = "[?](#C8A261) "
+deleted = "[×](#E86A3A) "
+conflicted = "[!](#E86A3A bold) "
+staged = "[+](#D3E1DB) "
+renamed = "[»](#D3E1DB) "
+ahead = "[⇡${count}](#D3E1DB) "
+behind = "[⇣${count}](#7D918A) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#C8A261) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#7D918A) "
